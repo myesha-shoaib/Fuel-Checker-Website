@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fuel Checker App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <section class="card">
+      <div class="icon">⛽</div>
+
+      <h1>Fuel Checker</h1>
+      <p>Check your vehicle fuel level instantly</p>
+
+      <div class="fuel-meter">
+        <div id="fuelBar"></div>
+      </div>
+
+      <input
+        type="number"
+        id="fuelInput"
+        placeholder="Enter fuel percentage"
+        min="0"
+        max="100"
+      />
+
+      <button onclick="checkFuel()">Check Fuel</button>
+
+      <div id="result" class="result">
+        Enter fuel percentage to see status
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
